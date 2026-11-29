@@ -168,11 +168,10 @@ Decided with Timos on 2026-11-25 from the open [GitHub issues](https://github.co
 - **Name the issue** in your hand-off. Don't close issues or comment on them (Rule 1); Timos closes them after the release.
 - **Keep this section true.** When an item is done, remove it here in the same hand-off; when the list is empty, ask Timos what comes next.
 
-Expected release: **v1.5.0** (minor, because of Glass Lite; latest tag on 2026-11-25: `v1.4.0`). Derive it from the remote tag as usual.
+Expected release: **v1.5.0** (minor, because of Glass Lite; latest tag on 2026-11-25: `v1.4.0`). Derive it from the remote tag as usual. Done first, on its own as **v1.4.1** (patch, decided 2026-11-29), waiting for the tag: gold on Stone light's active fill ([#1](https://github.com/zacharatos/pulse-theme/issues/1)), with the active step at 11% and hover at 8.75% of the text colour (`palette.mjs`), and the pair checked in `contrast.mjs`. Glass Lite and the state colours wait for the wall tablet, so it can be judged on the real device.
 
-1. **Gold on Stone light's active fill ([#1](https://github.com/zacharatos/pulse-theme/issues/1)).** Decided on 2026-10-16: option B, lighten Stone light's active step, through the solver's targets in `palette.mjs`, never in the YAML. `contrast.mjs` must pass with no new entry in `EXCEPTIONS`. Show Timos before and after (`test/preview.html`, Pulse light).
-2. **Pulse Glass Lite ([#2](https://github.com/zacharatos/pulse-theme/issues/2)):** Glass without the blur, for wall tablets (a cheap tablet can't afford `backdrop-filter`). The same token contract as the other variations, light and dark, AA everywhere. **Ask Timos about the name and whether it is a fourth theme in `pulse.yaml`** before you start.
-3. **State colours that follow Pulse's meanings ([#4](https://github.com/zacharatos/pulse-theme/issues/4)),** starting with motion "detected", which still shares the lights' gold. In all three variations.
+1. **Pulse Glass Lite ([#2](https://github.com/zacharatos/pulse-theme/issues/2)):** Glass without the blur, for wall tablets (a cheap tablet can't afford `backdrop-filter`). The same token contract as the other variations, light and dark, AA everywhere. **Ask Timos about the name and whether it is a fourth theme in `pulse.yaml`** before you start.
+2. **State colours that follow Pulse's meanings ([#4](https://github.com/zacharatos/pulse-theme/issues/4)),** starting with motion "detected", which still shares the lights' gold. In all three variations.
 
 Only if Timos adds it: the accent-override docs ([#6](https://github.com/zacharatos/pulse-theme/issues/6)). Not in this version: the time-of-day background ([#3](https://github.com/zacharatos/pulse-theme/issues/3)) and the AAA variant ([#5](https://github.com/zacharatos/pulse-theme/issues/5)).
 

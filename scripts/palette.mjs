@@ -44,7 +44,9 @@ export const VARIATIONS = [
       border: 1, shadow: "inset 0 1px 0 rgba(255, 244, 228, 0.06), 0 1px 2px rgba(0, 0, 0, 0.35), 0 10px 28px -12px rgba(0, 0, 0, 0.6)",
       chip: { on: "text", alpha: 0.07 } },
     light: { neutral: [75, 0.009], L: { bg: 0.948, card: 0.998, section: 0.92 }, cardChroma: 0.25, accent: [272, 0.085], divider: "rgba(40, 36, 30, 0.07)", statePrefer: 0.68,
-      border: 1, shadow: STONE_LIGHT_SHADOW, chip: { on: "text", alpha: 0.065 } },
+      border: 1, shadow: STONE_LIGHT_SHADOW,
+      // Hover and active a touch lighter than the default steps, so a lit light's gold icon reads on an active chip (2.1:1, issue #1).
+      chip: { on: "text", alpha: 0.065, hover: { on: "text", alpha: 0.0875 }, strong: { on: "text", alpha: 0.11 } } },
   },
   {
     // Pulse Glass: visionOS-like. Frosted panels with a light rim and a soft drop shadow over a graphite background:

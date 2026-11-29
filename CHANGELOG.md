@@ -4,6 +4,16 @@ Every release of Pulse Theme, newest first. Format: [Keep a Changelog](https://k
 
 Sections inside a version, only those that apply: **All variations**, **Pulse**, **Pulse Glass**, **Pulse Tonal**, **For card authors**. Inside a section: *Added*, *Changed*, *Fixed*, *Removed*, and **Breaking** first when there is something you have to act on.
 
+## [1.4.1] - 2026-11-29
+
+### Pulse
+
+- **Fixed:** lit lights are easier to see on an active chip in Pulse (light): the active fill, and the hover step under it, are a touch lighter, so the gold icon of an "on" Lights action or a lit mode stands out. Gold itself is unchanged, and so are Pulse dark, Pulse Glass and Pulse Tonal. ([#1](https://github.com/zacharatos/pulse-theme/issues/1))
+
+### For card authors
+
+- **Changed:** in Pulse light, `--pulse-surface-neutral-hover` and `--pulse-surface-neutral-strong` are a little lighter. Token names and meanings are unchanged; `scripts/contrast.mjs` now checks gold on the active fill (the 2.1:1 gold exception).
+
 ## [1.4.0] - 2026-10-11
 
 ### Pulse

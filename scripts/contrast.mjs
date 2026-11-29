@@ -51,8 +51,8 @@ function check(name, mode, v) {
   pair("Secondary text on chips", "secondary-text-color", chips, 4.5);
   pair("Text on active fills", "primary-text-color", strong, 4.5);
   pair("Accent icon on active fills", "pulse-accent", strong, 3);
-  // Not checked yet: gold on an active fill in Pulse light measures ~1.95, under the gold exception's 2.1
-  // (an "on" Lights action in Area Pulse). Open question for Timos, see decision 0001, Phase 5.
+  // Lit lights on an active fill (an "on" Lights action in Area Pulse, a lit mode): gold, so the 2.1 exception applies in light.
+  pair("Gold icon on active fills", "pulse-active", strong, 3);
   pair("Secondary text on page", "secondary-text-color", [page, ...stops], 4.5);
   pair("Text on header", "app-header-text-color", header, 4.5);
   pair("Text on sidebar", "sidebar-text-color", sidebar, 4.5);
