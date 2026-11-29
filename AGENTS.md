@@ -161,19 +161,21 @@ HA's `ha-switch` reads `switch-checked-color`, `switch-unchecked-button-color` a
 
 ## The next version (planned)
 
-Decided with Timos on 2026-11-25 from the open [GitHub issues](https://github.com/zacharatos/pulse-theme/issues). When he says "let's do the next version", this is the list, in this order. It is not a licence to start on your own: wait until he asks.
+Decided with Timos on 2026-11-25 and updated on 2026-11-29 from the open [GitHub issues](https://github.com/zacharatos/pulse-theme/issues). When he says "let's do the next version", this is the list, in this order. It is not a licence to start on your own: wait until he asks.
 
 - **The issue is the spec; this section is the order and the decisions taken since.** Read each issue (`gh issue view <n>` or the web page) before you start, including its comments.
 - **One item at a time, one diff each** ("Small diffs" above), each with its own hand-off, so he can look at it in light and dark before the next one.
 - **Name the issue** in your hand-off. Don't close issues or comment on them (Rule 1); Timos closes them after the release.
 - **Keep this section true.** When an item is done, remove it here in the same hand-off; when the list is empty, ask Timos what comes next.
 
-Expected release: **v1.5.0** (minor, because of Glass Lite; latest tag on 2026-11-25: `v1.4.0`). Derive it from the remote tag as usual. Done first, on its own as **v1.4.1** (patch, decided 2026-11-29), waiting for the tag: gold on Stone light's active fill ([#1](https://github.com/zacharatos/pulse-theme/issues/1)), with the active step at 11% and hover at 8.75% of the text colour (`palette.mjs`), and the pair checked in `contrast.mjs`. Glass Lite and the state colours wait for the wall tablet, so it can be judged on the real device.
+Expected release: **v1.5.0** (minor, because of Glass Lite; latest tag on 2026-11-29: `v1.4.1`). Derive it from the remote tag as usual. Gold on Stone light's active fill ([#1](https://github.com/zacharatos/pulse-theme/issues/1)) shipped on its own in v1.4.1. Glass Lite and the state colours wait for the wall tablet, so they can be judged on the real device; the docs item doesn't, and can go first.
 
 1. **Pulse Glass Lite ([#2](https://github.com/zacharatos/pulse-theme/issues/2)):** Glass without the blur, for wall tablets (a cheap tablet can't afford `backdrop-filter`). The same token contract as the other variations, light and dark, AA everywhere. **Ask Timos about the name and whether it is a fourth theme in `pulse.yaml`** before you start.
 2. **State colours that follow Pulse's meanings ([#4](https://github.com/zacharatos/pulse-theme/issues/4)),** starting with motion "detected", which still shares the lights' gold. In all three variations.
 
-Only if Timos adds it: the accent-override docs ([#6](https://github.com/zacharatos/pulse-theme/issues/6)). Not in this version: the time-of-day background ([#3](https://github.com/zacharatos/pulse-theme/issues/3)) and the AAA variant ([#5](https://github.com/zacharatos/pulse-theme/issues/5)).
+3. **Document how to set your own accent colour per variation ([#6](https://github.com/zacharatos/pulse-theme/issues/6)).** Docs only: a README section with a working example for each variation, and which tokens follow the accent. Added on 2026-11-29.
+
+Not in this version: the time-of-day background ([#3](https://github.com/zacharatos/pulse-theme/issues/3)) and the AAA variant ([#5](https://github.com/zacharatos/pulse-theme/issues/5)).
 
 ## Where it can evolve
 
